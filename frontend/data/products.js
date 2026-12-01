@@ -44,7 +44,7 @@ const PRODUCTS = [
         quantity: 10,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-2/1.jpg', 'images/products/product-2/2.jpg', 'images/products/product-2/3.jpg', 'images/products/product-2/4.jpg']
+        images: ['images/parts/1.webp']
     },
     {
         id: 3,
@@ -56,7 +56,7 @@ const PRODUCTS = [
         quantity: 4,
         status: 'in_stock',
         car: 'Skoda',
-        images: ['images/products/product-3/1.jpg', 'images/products/product-3/2.jpg', 'images/products/product-3/3.jpg', 'images/products/product-3/4.jpg']
+        images: ['images/parts/2.webp']
     },
 
     // ======================== DENSO (3) ========================
@@ -70,7 +70,8 @@ const PRODUCTS = [
         quantity: 30,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-4/1.jpg', 'images/products/product-4/2.jpg', 'images/products/product-4/3.jpg', 'images/products/product-4/4.jpg']
+        images: ['images/verified/4.webp'],
+        photoSource: "https://www.cars-equipment.com/en/shop/engine-parts-20/oem-sc20hr11-90919-01253-denso-spark/"
     },
     {
         id: 5,
@@ -82,7 +83,7 @@ const PRODUCTS = [
         quantity: 45,
         status: 'in_stock',
         car: 'Kia',
-        images: ['images/products/product-5/1.jpg', 'images/products/product-5/2.jpg', 'images/products/product-5/3.jpg', 'images/products/product-5/4.jpg']
+        images: ['images/parts/3.webp']
     },
     {
         id: 6,
@@ -94,7 +95,8 @@ const PRODUCTS = [
         quantity: 8,
         status: 'in_stock',
         car: 'Mazda',
-        images: ['images/products/product-6/1.jpg', 'images/products/product-6/2.jpg', 'images/products/product-6/3.jpg', 'images/products/product-6/4.jpg']
+        images: ['images/verified/6.webp'],
+        photoSource: "https://www.autopartsandstuff.com/products/denso-234-4138-oxygen-sensor"
     },
 
     // ======================== MANN-FILTER (3) ========================
@@ -108,7 +110,8 @@ const PRODUCTS = [
         quantity: 50,
         status: 'in_stock',
         car: 'Volkswagen',
-        images: ['images/products/product-7/1.jpg', 'images/products/product-7/2.jpg', 'images/products/product-7/3.jpg', 'images/products/product-7/4.jpg']
+        images: ['images/verified/7.webp'],
+        photoSource: "https://www.mann-filter.com/us-en/catalog/search-results/product.html/w914/2_mann-filter.html"
     },
     {
         id: 8,
@@ -120,7 +123,8 @@ const PRODUCTS = [
         quantity: 35,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-8/1.jpg', 'images/products/product-8/2.jpg', 'images/products/product-8/3.jpg', 'images/products/product-8/4.jpg']
+        images: ['images/verified/8.webp'],
+        photoSource: "https://www.mann-filter.com/in-en/catalogue/search-results/product.html/c25114_mann-filter.html"
     },
     {
         id: 9,
@@ -132,7 +136,8 @@ const PRODUCTS = [
         quantity: 40,
         status: 'in_stock',
         car: 'Kia',
-        images: ['images/products/product-9/1.jpg', 'images/products/product-9/2.jpg', 'images/products/product-9/3.jpg', 'images/products/product-9/4.jpg']
+        images: ['images/verified/9.webp'],
+        photoSource: "https://www.motointegrator.nl/producten/1266291-cabinefilter-mann-filter-cuk-26-009"
     },
 
     // ======================== NGK (3) ========================
@@ -146,7 +151,8 @@ const PRODUCTS = [
         quantity: 25,
         status: 'in_stock',
         car: 'Kia',
-        images: ['images/products/product-10/1.jpg', 'images/products/product-10/2.jpg', 'images/products/product-10/3.jpg', 'images/products/product-10/4.jpg']
+        images: ['images/verified/10.webp'],
+        photoSource: "https://www.winparts.nl/motordelen-toebehoren/bougies/c53/bougie-ifr6t11-ifr6t11-ngk/p93918.html"
     },
     {
         id: 11,
@@ -158,7 +164,7 @@ const PRODUCTS = [
         quantity: 30,
         status: 'in_stock',
         car: 'Hyundai',
-        images: ['images/products/product-11/1.jpg', 'images/products/product-11/2.jpg', 'images/products/product-11/3.jpg', 'images/products/product-11/4.jpg']
+        images: ['images/parts/3.webp']
     },
     {
         id: 12,
@@ -170,7 +176,8 @@ const PRODUCTS = [
         quantity: 15,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-12/1.jpg', 'images/products/product-12/2.jpg', 'images/products/product-12/3.jpg', 'images/products/product-12/4.jpg']
+        images: ['images/verified/12.webp'],
+        photoSource: "https://www.winparts.be/motordelen-toebehoren/bougies/c53/bougie-pfr6b-pfr6b-ngk/p112983.html"
     },
 
     // ======================== BREMBO (3) ========================
@@ -184,7 +191,8 @@ const PRODUCTS = [
         quantity: 8,
         status: 'in_stock',
         car: 'Kia',
-        images: ['images/products/product-13/1.jpg', 'images/products/product-13/2.jpg', 'images/products/product-13/3.jpg', 'images/products/product-13/4.jpg']
+        images: ['images/verified/13.webp'],
+        photoSource: "https://www.bremboparts.com/europe/nl/catalogue/pad/P_85_020"
     },
     {
         id: 14,
@@ -196,7 +204,7 @@ const PRODUCTS = [
         quantity: 5,
         status: 'in_stock',
         car: 'Hyundai',
-        images: ['images/products/product-14/1.jpg', 'images/products/product-14/2.jpg', 'images/products/product-14/3.jpg', 'images/products/product-14/4.jpg']
+        images: ['images/parts/1.webp']
     },
     {
         id: 15,
@@ -208,7 +216,7 @@ const PRODUCTS = [
         quantity: 2,
         status: 'on_order',
         car: 'BMW',
-        images: ['images/products/product-15/1.jpg', 'images/products/product-15/2.jpg', 'images/products/product-15/3.jpg', 'images/products/product-15/4.jpg']
+        images: ['images/parts/8.webp']
     },
 
     // ======================== SACHS (3) ========================
@@ -222,7 +230,7 @@ const PRODUCTS = [
         quantity: 12,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-16/1.jpg', 'images/products/product-16/2.jpg', 'images/products/product-16/3.jpg', 'images/products/product-16/4.jpg']
+        images: ['images/parts/9.webp']
     },
     {
         id: 17,
@@ -234,7 +242,8 @@ const PRODUCTS = [
         quantity: 8,
         status: 'in_stock',
         car: 'Volkswagen',
-        images: ['images/products/product-17/1.jpg', 'images/products/product-17/2.jpg', 'images/products/product-17/3.jpg', 'images/products/product-17/4.jpg']
+        images: ['images/verified/17.webp'],
+        photoSource: "https://spareto.com/products/sachs-shock-absorber/315-678"
     },
     {
         id: 18,
@@ -246,7 +255,7 @@ const PRODUCTS = [
         quantity: 4,
         status: 'in_stock',
         car: 'Volkswagen',
-        images: ['images/products/product-18/1.jpg', 'images/products/product-18/2.jpg', 'images/products/product-18/3.jpg', 'images/products/product-18/4.jpg']
+        images: ['images/parts/11.webp']
     },
 
     // ======================== HELLA (3) ========================
@@ -260,7 +269,7 @@ const PRODUCTS = [
         quantity: 40,
         status: 'in_stock',
         car: 'Kia',
-        images: ['images/products/product-19/1.jpg', 'images/products/product-19/2.jpg', 'images/products/product-19/3.jpg', 'images/products/product-19/4.jpg']
+        images: ['images/parts/12.webp']
     },
     {
         id: 20,
@@ -272,7 +281,7 @@ const PRODUCTS = [
         quantity: 35,
         status: 'in_stock',
         car: 'Lada',
-        images: ['images/products/product-20/1.jpg', 'images/products/product-20/2.jpg', 'images/products/product-20/3.jpg', 'images/products/product-20/4.jpg']
+        images: ['images/parts/13.webp']
     },
     {
         id: 21,
@@ -284,7 +293,7 @@ const PRODUCTS = [
         quantity: 6,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-21/1.jpg', 'images/products/product-21/2.jpg', 'images/products/product-21/3.jpg', 'images/products/product-21/4.jpg']
+        images: ['images/parts/14.webp']
     },
 
     // ======================== VARTA (3) ========================
@@ -298,7 +307,7 @@ const PRODUCTS = [
         quantity: 6,
         status: 'in_stock',
         car: 'Lada',
-        images: ['images/products/product-22/1.jpg', 'images/products/product-22/2.jpg', 'images/products/product-22/3.jpg', 'images/products/product-22/4.jpg']
+        images: ['images/parts/2.webp']
     },
     {
         id: 23,
@@ -310,7 +319,7 @@ const PRODUCTS = [
         quantity: 5,
         status: 'in_stock',
         car: 'Volkswagen',
-        images: ['images/products/product-23/1.jpg', 'images/products/product-23/2.jpg', 'images/products/product-23/3.jpg', 'images/products/product-23/4.jpg']
+        images: ['images/parts/2.webp']
     },
     {
         id: 24,
@@ -322,7 +331,7 @@ const PRODUCTS = [
         quantity: 3,
         status: 'in_stock',
         car: 'Toyota',
-        images: ['images/products/product-24/1.jpg', 'images/products/product-24/2.jpg', 'images/products/product-24/3.jpg', 'images/products/product-24/4.jpg']
+        images: ['images/parts/2.webp']
     },
 
     // ======================== MOBIL (3) ========================
@@ -336,7 +345,7 @@ const PRODUCTS = [
         quantity: 30,
         status: 'in_stock',
         car: 'все',
-        images: ['images/products/product-25/1.jpg', 'images/products/product-25/2.jpg', 'images/products/product-25/3.jpg', 'images/products/product-25/4.jpg']
+        images: ['images/parts/15.webp']
     },
     {
         id: 26,
@@ -348,7 +357,7 @@ const PRODUCTS = [
         quantity: 25,
         status: 'in_stock',
         car: 'все',
-        images: ['images/products/product-26/1.jpg', 'images/products/product-26/2.jpg', 'images/products/product-26/3.jpg', 'images/products/product-26/4.jpg']
+        images: ['images/parts/15.webp']
     },
     {
         id: 27,
@@ -360,7 +369,7 @@ const PRODUCTS = [
         quantity: 18,
         status: 'in_stock',
         car: 'BMW',
-        images: ['images/products/product-27/1.jpg', 'images/products/product-27/2.jpg', 'images/products/product-27/3.jpg', 'images/products/product-27/4.jpg']
+        images: ['images/parts/15.webp']
     },
 
     // ======================== CASTROL (3) ========================
@@ -374,7 +383,7 @@ const PRODUCTS = [
         quantity: 25,
         status: 'in_stock',
         car: 'Volkswagen',
-        images: ['images/products/product-28/1.jpg', 'images/products/product-28/2.jpg', 'images/products/product-28/3.jpg', 'images/products/product-28/4.jpg']
+        images: ['images/parts/15.webp']
     },
     {
         id: 29,
@@ -386,7 +395,7 @@ const PRODUCTS = [
         quantity: 28,
         status: 'in_stock',
         car: 'все',
-        images: ['images/products/product-29/1.jpg', 'images/products/product-29/2.jpg', 'images/products/product-29/3.jpg', 'images/products/product-29/4.jpg']
+        images: ['images/parts/15.webp']
     },
     {
         id: 30,
@@ -398,7 +407,7 @@ const PRODUCTS = [
         quantity: 25,
         status: 'in_stock',
         car: 'все',
-        images: ['images/products/product-30/1.jpg', 'images/products/product-30/2.jpg', 'images/products/product-30/3.jpg', 'images/products/product-30/4.jpg']
+        images: ['images/parts/16.webp']
     }
 ];
 
